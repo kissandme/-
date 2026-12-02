@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-02T10:27:24",
+ "generated_at": "2026-12-02T10:35:21",
  "devices": [
   {
    "device_id": "dev-d1b6c3f9",
    "device_name": "GDH2606225524",
-   "exported_at": "2026-12-02T10:27:14",
+   "exported_at": "2026-12-02T10:35:10",
    "counts": {
     "ratings.jsonl": 63,
     "feedback.jsonl": 7,
