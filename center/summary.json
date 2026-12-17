@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-17T14:01:54",
+ "generated_at": "2026-12-17T14:07:02",
  "devices": [
   {
    "device_id": "dev-d1b6c3f9",
    "device_name": "GDH2606225524",
-   "exported_at": "2026-12-17T14:01:44",
+   "exported_at": "2026-12-17T14:06:52",
    "counts": {
-    "ratings.jsonl": 63,
+    "ratings.jsonl": 64,
     "feedback.jsonl": 7,
     "weight_history.jsonl": 2,
     "train_runs.jsonl": 3
@@ -14,7 +14,7 @@
   }
  ],
  "totals": {
-  "ratings": 62,
+  "ratings": 63,
   "feedback": 7,
   "train_runs": 3,
   "weight_versions": 2,
@@ -22,14 +22,14 @@
  },
  "levels": {
   "一般": 7,
-  "可复用": 34,
+  "可复用": 35,
   "特定好用": 21
  },
  "raters": {
   "lead": 1,
   "director": 46,
   "user": 9,
-  "基米": 6
+  "基米": 7
  },
  "verdicts": {
   "不符合情绪": 7
@@ -46,7 +46,7 @@
  ],
  "by_device": {
   "dev-d1b6c3f9": {
-   "ratings": 62,
+   "ratings": 63,
    "feedback": 7,
    "train": 3
   }
