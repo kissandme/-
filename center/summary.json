@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-18T17:19:29",
+ "generated_at": "2026-12-18T17:26:20",
  "devices": [
   {
    "device_id": "dev-d1b6c3f9",
    "device_name": "GDH2606225524",
-   "exported_at": "2026-12-18T17:19:17",
+   "exported_at": "2026-12-18T17:26:10",
    "counts": {
     "ratings.jsonl": 64,
-    "feedback.jsonl": 7,
-    "weight_history.jsonl": 2,
+    "feedback.jsonl": 8,
+    "weight_history.jsonl": 3,
     "train_runs.jsonl": 3
    }
   }
  ],
  "totals": {
   "ratings": 63,
-  "feedback": 7,
+  "feedback": 8,
   "train_runs": 3,
-  "weight_versions": 2,
-  "excluded_tracks": 7
+  "weight_versions": 3,
+  "excluded_tracks": 8
  },
  "levels": {
   "一般": 7,
@@ -32,7 +32,7 @@
   "基米": 7
  },
  "verdicts": {
-  "不符合情绪": 7
+  "不符合情绪": 8
  },
  "top_queries": [
   [
@@ -42,27 +42,32 @@
   [
    "温情",
    1
+  ],
+  [
+   "悲伤",
+   1
   ]
  ],
  "by_device": {
   "dev-d1b6c3f9": {
    "ratings": 63,
-   "feedback": 7,
+   "feedback": 8,
    "train": 3
   }
  },
  "latest_weights": {
-  "ts": "2026-11-18T00:06:00",
-  "version": "learned_feedback_7",
+  "ts": "2026-12-18T17:22:15",
+  "version": "learned_feedback_8",
   "weights": {
    "direction": 0.29,
    "fit": 0.05,
    "energy": 0.05,
    "struct": 0.04,
    "soft": 0.14,
-   "verdict": 0.24000000000000002
+   "verdict": 0.25,
+   "yika": 0.06
   },
-  "n": 7,
+  "n": 8,
   "trigger": "learn",
   "_device": "dev-d1b6c3f9"
  },
@@ -214,6 +219,22 @@
  ],
  "recent_weights": [
   {
+   "ts": "2026-12-18T17:22:15",
+   "version": "learned_feedback_8",
+   "weights": {
+    "direction": 0.29,
+    "fit": 0.05,
+    "energy": 0.05,
+    "struct": 0.04,
+    "soft": 0.14,
+    "verdict": 0.25,
+    "yika": 0.06
+   },
+   "n": 8,
+   "trigger": "learn",
+   "_device": "dev-d1b6c3f9"
+  },
+  {
    "ts": "2026-11-18T00:06:00",
    "version": "learned_feedback_7",
    "weights": {
@@ -263,6 +284,7 @@
   "7b717a41325a0ea1f19341118dcda157900d503a",
   "c112d36544d85625544c2f5f708e8e2726591ee3",
   "d9c8beef66baf93f8f3ee20b6303832d9530b06d",
-  "e95de897570be0895948c875ceb4a74843101a67"
+  "e95de897570be0895948c875ceb4a74843101a67",
+  "efd95c5266d7fe1e3ee6eed563e7149870618bdf"
  ]
 }
