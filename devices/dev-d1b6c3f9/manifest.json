@@ -2,11 +2,11 @@
  "device_id": "dev-d1b6c3f9",
  "device_name": "GDH2606225524",
  "rater": "基米",
- "exported_at": "2026-12-18T17:19:17",
+ "exported_at": "2026-12-18T17:26:10",
  "counts": {
   "ratings.jsonl": 64,
-  "feedback.jsonl": 7,
-  "weight_history.jsonl": 2,
+  "feedback.jsonl": 8,
+  "weight_history.jsonl": 3,
   "train_runs.jsonl": 3
  }
 }
